@@ -1,0 +1,27 @@
+{
+  "trash_id": "non-hevc-10bit",
+  "trash_scores": {
+    "default": -500
+  },
+  "name": "Non-HEVC 10bit",
+  "specifications": [
+    {
+      "name": "Not HEVC",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": "[xh][ ._-]?265|\\bHEVC(\\b|\\d)"
+      }
+    },
+    {
+      "name": "10bit",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": true,
+      "fields": {
+        "value": "10[.-]?bit|hi10p"
+      }
+    }
+  ]
+}
