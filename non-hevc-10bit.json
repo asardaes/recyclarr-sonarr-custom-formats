@@ -11,7 +11,7 @@
       "negate": true,
       "required": true,
       "fields": {
-        "value": "[xh][ ._-]?265|\\bHEVC(\\b|\\d)"
+        "value": "[xh][ ._-]?265|\\bHEVC(\\b|\\d)|\\bAV1\\b"
       }
     },
     {
